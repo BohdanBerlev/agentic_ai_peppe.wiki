@@ -13,7 +13,7 @@
 | QA & Test Engineer | pytest, regression tests, agent evaluation | Maxim Bers/Lars Boos | agent | planned |
 | DevOps Engineer | Docker, GitHub Actions, build, deployment | Bohdan Berlev | human | planned |
 | AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | Lars Boos/Bohdan Berlev | hybrid | planned |
-| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | human | agent | planned |
+| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Lars Boos/Bohdan Berlev | agent | planned |
 
 ## Notes
 
