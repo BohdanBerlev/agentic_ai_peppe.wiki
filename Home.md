@@ -12,7 +12,7 @@
 | Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | hybrid | backlog | requirements_agent |
 | QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog | qa_security_agent |
 | DevOps Engineer | Docker, GitHub Actions, build, deployment | Lars Boos | hybrid | backlog | - |
-| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog | qa_security_agent |
+| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | Maxim Bers | agent | backlog | qa_security_agent |
 | Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog | cost_agent |
 
 ## Notes
