@@ -8,10 +8,10 @@
 | Software Architect | System architecture, interfaces, ADRs, technical standards | --- | hybrid | backlog |
 | Backend / API Engineer | FastAPI, business logic, API contracts | Maxim Bers/Lars Boos | hybrid | backlog |
 | Data & RAG Engineer | PostgreSQL, pgvector, ingestion, retrieval, embeddings | Maxim Bers | hybrid | backlog |
-| Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | hybrid | backlog |
-| Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | agent | backlog |
+| Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | human | backlog |
+| Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | human | backlog |
 | QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog |
-| DevOps Engineer | Docker, GitHub Actions, build, deployment | ---- | human | backlog |
+| DevOps Engineer | Docker, GitHub Actions, build, deployment | David Pisarkiewicz | hybrid | backlog |
 | AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog |
 | Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog |
 
