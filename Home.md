@@ -1,19 +1,19 @@
 # Company Roles
 
-| Role | Main Responsibility | current_actor_type | target_actor_type | implementation_status |
-|--------|--------|--------|--------|--------|
-| Managing Director / Customer Lead | Customer communication, priorities, company decisions | Mehrose Farooq | human | backlog |
-| Product Owner / Requirements Engineer | Requirements, user stories, acceptance criteria | agent | agent | planned |
-| Project Manager | Planning, task assignment, dependencies, delivery risks | Lars Boos | hybrid | backlog |
-| Software Architect | System architecture, interfaces, ADRs, technical standards | --- | agent | backlog |
-| Backend / API Engineer | FastAPI, business logic, API contracts | --- | agent | backlog |
-| Data & RAG Engineer | PostgreSQL, pgvector, ingestion, retrieval, embeddings | --- | agent | backlog |
-| Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | hybrid | backlog |
-| Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | hybrid | backlog |
-| QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog |
-| DevOps Engineer | Docker, GitHub Actions, build, deployment | --- | hybrid | backlog |
-| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog |
-| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog |
+| Role | Main Responsibility | current_actor_type | target_actor_type | implementation_status | supporting_agent_name |
+|--------|--------|--------|--------|--------|--------|
+| Managing Director / Customer Lead | Customer communication, priorities, company decisions | Mehrose Farooq | human | backlog | - |
+| Product Owner / Requirements Engineer | Requirements, user stories, acceptance criteria | agent | agent | planned | - |
+| Project Manager | Planning, task assignment, dependencies, delivery risks | Lars Boos | hybrid | backlog | - |
+| Software Architect | System architecture, interfaces, ADRs, technical standards | --- | agent | backlog | - |
+| Backend / API Engineer | FastAPI, business logic, API contracts | --- | agent | backlog | - |
+| Data & RAG Engineer | PostgreSQL, pgvector, ingestion, retrieval, embeddings | --- | agent | backlog | - |
+| Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | hybrid | backlog | - |
+| Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | hybrid | backlog | - |
+| QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog | - |
+| DevOps Engineer | Docker, GitHub Actions, build, deployment | --- | hybrid | backlog | - |
+| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog | - |
+| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog | - |
 
 ## Notes
 
