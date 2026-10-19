@@ -3,16 +3,16 @@
 | Role | Main Responsibility | current_actor_type | target_actor_type | implementation_status | supporting_agent_name |
 |--------|--------|--------|--------|--------|--------|
 | Managing Director / Customer Lead | Customer communication, priorities, company decisions | Mehrose Farooq | human | backlog | - |
-| Product Owner / Requirements Engineer | Requirements, user stories, acceptance criteria | agent | agent | planned | - |
-| Project Manager | Planning, task assignment, dependencies, delivery risks | Lars Boos | hybrid | backlog | - |
-| Software Architect | System architecture, interfaces, ADRs, technical standards | --- | agent | backlog | - |
+| Product Owner / Requirements Engineer | Requirements, user stories, acceptance criteria | agent | agent | planned | requirements_agent |
+| Project Manager | Planning, task assignment, dependencies, delivery risks | Lars Boos | hybrid | backlog | requirements_agent |
+| Software Architect | System architecture, interfaces, ADRs, technical standards | --- | agent | backlog | architect_agent |
 | Backend / API Engineer | FastAPI, business logic, API contracts | --- | agent | backlog | - |
 | Data & RAG Engineer | PostgreSQL, pgvector, ingestion, retrieval, embeddings | --- | agent | backlog | - |
 | Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | hybrid | backlog | - |
 | Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | hybrid | backlog | - |
-| QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog | - |
+| QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog | qa_security_agent |
 | DevOps Engineer | Docker, GitHub Actions, build, deployment | --- | hybrid | backlog | - |
-| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog | - |
+| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog | qa_security_agent |
 | Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog | - |
 
 ## Notes
