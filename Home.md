@@ -10,10 +10,10 @@
 | Data & RAG Engineer | PostgreSQL, pgvector, ingestion, retrieval, embeddings | Maxim Bers | hybrid | backlog |
 | Agent Engineer | LangGraph workflows, LangChain, agent state, tools | David Pisarkiewicz | hybrid | backlog |
 | Integration Engineer | Agent-to-agent and agent-to-system interfaces | David Pisarkiewicz | agent | backlog |
-| QA & Test Engineer | pytest, regression tests, agent evaluation | Maxim Bers/Lars Boos | agent | backlog |
+| QA & Test Engineer | pytest, regression tests, agent evaluation | agent | agent | backlog |
 | DevOps Engineer | Docker, GitHub Actions, build, deployment | ---- | human | backlog |
-| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | Lars Boos | hybrid | backlog |
-| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Lars Boos | agent | backlog |
+| AI Safety & Security Engineer | Tool permissions, guardrails, secrets, agent risks | agent | agent | backlog |
+| Cost & Observability Engineer | Traces, execution times, token usage, cost engineering | Maxim Bers | hybrid | backlog |
 
 ## Notes
 
